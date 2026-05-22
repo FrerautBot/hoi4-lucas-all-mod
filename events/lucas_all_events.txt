@@ -1,0 +1,51 @@
+add_namespace = lucas_all
+
+# Evento oculto que se dispara 1 dia despues de la decision ALL
+# Necesario porque set_technology y add_equipment_to_stockpile no pueden correr en el mismo tick
+country_event = {
+	id = lucas_all.1
+	hidden = yes
+	is_triggered_only = yes
+
+	immediate = {
+		# Infanteria y soporte
+		add_equipment_to_stockpile = { type = infantry_equipment_3                          amount = 10000000 }
+		add_equipment_to_stockpile = { type = support_equipment                             amount = 10000000 }
+
+		# Artilleria
+		add_equipment_to_stockpile = { type = artillery_equipment_3                         amount = 10000000 }
+		add_equipment_to_stockpile = { type = rocket_artillery_equipment_2                  amount = 10000000 }
+		add_equipment_to_stockpile = { type = anti_tank_equipment_3                         amount = 10000000 }
+		add_equipment_to_stockpile = { type = anti_air_equipment_3                          amount = 10000000 }
+		add_equipment_to_stockpile = { type = motorized_rocket_equipment_1                  amount = 10000000 }
+		add_equipment_to_stockpile = { type = super_heavy_artillery_equipment_1             amount = 1000000  }
+		add_equipment_to_stockpile = { type = self_propelled_super_heavy_artillery_equipment_1 amount = 1000000 }
+
+		# Vehiculos
+		add_equipment_to_stockpile = { type = motorized_equipment_1                         amount = 10000000 }
+		add_equipment_to_stockpile = { type = motorbike_equipment_1                         amount = 5000000  }
+		add_equipment_to_stockpile = { type = mechanized_equipment_3                        amount = 10000000 }
+		add_equipment_to_stockpile = { type = amphibious_mechanized_equipment_2             amount = 5000000  }
+		add_equipment_to_stockpile = { type = armored_car_equipment_2                       amount = 10000000 }
+
+		# Tanques (chassis NSB)
+		add_equipment_to_stockpile = { type = light_tank_chassis_3                          amount = 10000000 }
+		add_equipment_to_stockpile = { type = medium_tank_chassis_3                         amount = 10000000 }
+		add_equipment_to_stockpile = { type = heavy_tank_chassis_3                          amount = 10000000 }
+		add_equipment_to_stockpile = { type = modern_tank_chassis_1                         amount = 10000000 }
+		add_equipment_to_stockpile = { type = super_heavy_tank_chassis_1                    amount = 1000000  }
+		add_equipment_to_stockpile = { type = amphibious_tank_chassis_1                     amount = 5000000  }
+
+		# Aviones (airframes nivel maximo)
+		add_equipment_to_stockpile = { type = small_plane_airframe_5                        amount = 10000000 }
+		add_equipment_to_stockpile = { type = medium_plane_airframe_4                       amount = 5000000  }
+		add_equipment_to_stockpile = { type = large_plane_airframe_4                        amount = 5000000  }
+		add_equipment_to_stockpile = { type = cv_small_plane_airframe_4                     amount = 5000000  }
+		add_equipment_to_stockpile = { type = helicopter_equipment_1                        amount = 5000000  }
+
+		# Logistica
+		add_equipment_to_stockpile = { type = train_equipment_3                             amount = 10000000 }
+		add_equipment_to_stockpile = { type = convoy_1                                      amount = 10000000 }
+	}
+
+}

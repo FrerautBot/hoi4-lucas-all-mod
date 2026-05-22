@@ -1,0 +1,9 @@
+lucas_all_cat = {
+	icon = GFX_decision_generic_army_support
+
+	allowed = { always = yes }
+	visible = { always = yes }
+
+	priority = 1000
+	visible_when_empty = no
+}
